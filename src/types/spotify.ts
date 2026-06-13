@@ -26,3 +26,12 @@ export interface Track {
   artists: Artist[];
   album?: { release_date?: string };
 }
+
+export interface AggregatedMetrics {
+  avgValence: number;
+  avgEnergy: number;
+  avgDanceability: number;
+  genreDNA: Record<string, number>;
+  archetype: string;
+  moodSpectrum: string[];
+}
